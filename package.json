@@ -1,0 +1,18 @@
+{
+  "name": "gitdebt-readme-action",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Action that finds the README images that no longer load and opens a pull request that replaces them",
+  "homepage": "https://gitdebt.com/integrations/readme-images",
+  "repository": "github:zhom/gitdebt-readme-action",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

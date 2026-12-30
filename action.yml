@@ -1,0 +1,21 @@
+name: Fix broken README images
+description: "Finds the images in your README that no longer load and opens a pull request that replaces the ones gitdebt can draw."
+author: gitdebt
+branding:
+  icon: image
+  color: red
+inputs:
+  mode:
+    description: "`fix` opens a pull request with the replacements. `check` only reports, and fails the job when an image does not load."
+    default: fix
+  token:
+    description: Writes the branch and the pull request.
+    default: ${{ github.token }}
+outputs:
+  broken:
+    description: The number of images that do not load.
+  pull-request:
+    description: The address of the pull request, when there is one.
+runs:
+  using: node24
+  main: src/main.mjs
